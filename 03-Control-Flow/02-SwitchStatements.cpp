@@ -9,10 +9,10 @@ int main () {
     int month;
 
     // User input
-    std::cout << "**********";
+    std::cout << "**********" << std::endl;
     std::cout << "Enter the month(1-12): ";
     std::cin >> month;
-    std::cout << "**********";
+    std::cout << "**********" << std::endl;
 
     // Switch case
     switch(month) {
