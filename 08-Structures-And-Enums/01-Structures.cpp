@@ -1,5 +1,6 @@
 #include <iostream>
 
+// Struct declaration
 struct student {
     std::string name;
     double cgpa;
